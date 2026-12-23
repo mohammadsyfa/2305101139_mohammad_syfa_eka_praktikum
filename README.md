@@ -17,14 +17,14 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | Arsitektur android | [Folder](./modul-1/) |
-| 02 | layout android | [Folder](./modul-2/) |
-| 03 | Gaya, Tema, dan Layout (RelativeLayout dan GridView) | [Folder](./modul-3/) |
-| 04 | Siklus Hidup Activity dan Menu | [Folder](./modul-4/) |
-| 05 | Explicit dan Implicit Intent | [Folder](./modul-5/) |
-| 06 | Fragment | [Folder](./modul-6/) |
-| 07 | Penyimpanan Lokal SQLite (CRUD dan RecyclerView) | [Folder](./modul-7/) |
-| 08 | RESTful API (Node.js dan Retrofit) | [Folder](./modul-8/) |
+| 01 | Arsitektur android | [Folder](./modul-01/) |
+| 02 | layout android | [Folder](./modul-02/) |
+| 03 | Gaya, Tema, dan Layout (RelativeLayout dan GridView) | [Folder](./modul-03/) |
+| 04 | Siklus Hidup Activity dan Menu | [Folder](./modul-04/) |
+| 05 | Explicit dan Implicit Intent | [Folder](./modul-05/) |
+| 06 | Fragment | [Folder](./modul-06/) |
+| 07 | Penyimpanan Lokal SQLite (CRUD dan RecyclerView) | [Folder](./modul-07/) |
+| 08 | RESTful API (Node.js dan Retrofit) | [Folder](./modul-08/) |
 
 ## Cara Menjalankan Aplikasi
 
