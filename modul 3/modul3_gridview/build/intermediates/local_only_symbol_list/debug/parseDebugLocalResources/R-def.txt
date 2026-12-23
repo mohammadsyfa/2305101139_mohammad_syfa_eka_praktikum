@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable pic_1
+drawable pic_10
+drawable pic_12
+drawable pic_13
+drawable pic_14
+drawable pic_15
+drawable pic_2
+drawable pic_3
+drawable pic_4
+drawable pic_5
+drawable pic_6
+drawable pic_7
+drawable pic_8
+drawable pic_9
+id grid_view
+layout gridview

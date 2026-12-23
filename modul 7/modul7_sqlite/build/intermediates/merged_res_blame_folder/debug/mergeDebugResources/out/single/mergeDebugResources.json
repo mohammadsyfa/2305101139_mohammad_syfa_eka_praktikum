@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.sqlitedemo.modul7_sqlite-debug-25:/layout_activity_main.xml.flat",
+        "source": "com.example.sqlitedemo.modul7_sqlite-main-27:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.sqlitedemo.modul7_sqlite-debug-25:/layout_item_student.xml.flat",
+        "source": "com.example.sqlitedemo.modul7_sqlite-main-27:/layout/item_student.xml"
+    }
+]

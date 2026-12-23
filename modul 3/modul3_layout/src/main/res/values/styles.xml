@@ -1,0 +1,4 @@
+<resources>
+<style name="GreenText" parent="TextAppearance.AppCompat"><item name="android:textColor">#00AA00</item></style>
+<style name="GreenText.Large"><item name="android:textSize">22sp</item></style>
+</resources>

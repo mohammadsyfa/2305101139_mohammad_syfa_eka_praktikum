@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.fragmentapp.modul6_fragment-debug-23:/layout_fragment_fourth.xml.flat",
+        "source": "com.example.fragmentapp.modul6_fragment-main-25:/layout/fragment_fourth.xml"
+    },
+    {
+        "merged": "com.example.fragmentapp.modul6_fragment-debug-23:/layout_fragment_second.xml.flat",
+        "source": "com.example.fragmentapp.modul6_fragment-main-25:/layout/fragment_second.xml"
+    },
+    {
+        "merged": "com.example.fragmentapp.modul6_fragment-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.example.fragmentapp.modul6_fragment-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.fragmentapp.modul6_fragment-debug-23:/layout_fragment_first.xml.flat",
+        "source": "com.example.fragmentapp.modul6_fragment-main-25:/layout/fragment_first.xml"
+    },
+    {
+        "merged": "com.example.fragmentapp.modul6_fragment-debug-23:/layout_fragment_third.xml.flat",
+        "source": "com.example.fragmentapp.modul6_fragment-main-25:/layout/fragment_third.xml"
+    }
+]
